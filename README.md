@@ -58,3 +58,6 @@ Deployed using Vercel.
 BTech Computer Science Engineering
 
 Project developed as part of practical full-stack development learning.
+## 🌍 Live Demo
+
+[Visit Glamour Glow Beauty Studio](https://beauty-parlour-nym3.vercel.app/)
